@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Андыков Даба — автоэнтузиаст, студент ИРНИТУ (Таможенное дело)</title>
+    <style>
+        /* Стили с автомобильной тематикой */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
+        }
+        header {
+            background: linear-gradient(135deg, #e63946 0%, #c1121f 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+            border-bottom: 4px solid #ffb703;
+        }
+        nav {
+            background: #0f3460;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        nav a {
+            color: #ffb703;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #e63946;
+            text-decoration: underline;
+        }
+        section {
+            background: rgba(30, 30, 46, 0.9);
+            padding: 25px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(5px);
+            border-left: 5px solid #e63946;
+        }
+        h1 {
+            color: white;
+            font-size: 2.5em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        h2 {
+            color: #ffb703;
+            border-left: 5px solid #e63946;
+            padding-left: 15px;
+            margin-top: 0;
+        }
+        h3 {
+            color: #f4a261;
+            margin-top: 20px;
+        }
+        .car-gallery {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .car-card {
+            background: #1a1a2e;
+            border-radius: 15px;
+            padding: 15px;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s;
+            border: 1px solid #e63946;
+        }
+        .car-card:hover {
+            transform: translateY(-5px);
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            list-style: none;
+            padding: 0;
+        }
+        .skills li {
+            background: #e63946;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 15px;
+            border: 3px solid #ffb703;
+        }
+        .quote {
+            font-style: italic;
+            background: #0f3460;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.2em;
+            border-left: none;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #aaa;
+            border-top: 1px solid #e63946;
+            margin-top: 20px;
+        }
+        a {
+            color: #ffb703;
+        }
+        a:hover {
+            color: #e63946;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🏎️ Андыков Даба</h1>
+    <p>Студент ИРНИТУ (Таможенное дело) | Автоэнтузиаст | Любитель тюнинга и доработок</p>
+    <p>«Хорошая машина — не та, что дорогая, а та, в которую вложена душа»</p>
+</header>
+
+<nav>
+    <a href="#about">Обо мне</a>
+    <a href="#cars">Мои автомобили</a>
+    <a href="#mods">Доработки</a>
+    <a href="#dream">Авто мечты</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contact">Контакты</a>
+</nav>
+
+<main>
+    <section id="about">
+        <h2>Обо мне</h2>
+        <article>
+            <h3>Кто я и чем живу</h3>
+            <p>Привет! Меня зовут <strong>Андыков Даба</strong>, мне 19 лет. Я студент <strong>Иркутского национального исследовательского технического университета (ИРНИТУ)</strong>, учусь на специальности <strong>«Таможенное дело»</strong>.</p>
+            <p>С детства люблю всё, что связано с техникой. Сейчас на любительском уровне занимаюсь <strong>постройкой и доработкой автомобилей</strong>. Для меня машина — не просто средство передвижения, а конструктор, который можно постоянно улучшать, делая её быстрее, красивее и удобнее.</p>
+            <p>В свободное время изучаю устройство двигателей, ходовой части, разбираюсь в электронике и мечтаю когда-нибудь построить свой идеальный проект с нуля.</p>
+        </article>
+    </section>
+
+    <section id="cars">
+        <h2>Мои автомобили и опыт</h2>
+        <h3>Что уже было в руках:</h3>
+        <ul>
+            <li><strong>ВАЗ 2107</strong> — первая машина, на которой учился ремонтировать всё своими руками. Сделал: замену подвески, шумоизоляцию, небольшую внешнюю доработку.</li>
+            <li><strong>Honda Civic (6 поколение)</strong> — проект для души. Легкий, юркий, с потенциалом. Планирую дорабатывать подвеску и двигатель.</li>
+        </ul>
+        
+        <h3>Что умею делать (на любительском уровне):</h3>
+        <ul class="skills">
+            <li>🔧 Мелкий ремонт двигателя</li>
+            <li>⚙️ Замена подвески и тормозов</li>
+            <li>🔌 Простая автоэлектрика</li>
+            <li>🎨 Детейлинг и полировка</li>
+            <li>🛞 Подбор колёс и шин</li>
+            <li>📦 Шумоизоляция салона</li>
+        </ul>
+    </section>
+
+    <section id="mods">
+        <h2>Популярные доработки, которые меня вдохновляют</h2>
+        <ol>
+            <li><strong>Чип-тюнинг</strong> — прошивка ЭБУ для увеличения мощности и крутящего момента.</li>
+            <li><strong>Заниженная подвеска</strong> (пружины/койловеры) — управляемость и внешний вид.</li>
+            <li><strong>Выпускная система</strong> — звук и небольшой прирост мощности.</li>
+            <li><strong>Впуск с нулевым сопротивлением</strong> — улучшение "дыхания" двигателя.</li>
+            <li><strong>Обвесы и антикрылья</strong> — агрессивный внешний вид и прижимная сила.</li>
+        </ol>
+        <p>⚠️ Важно: всё делаю аккуратно, с учётом законов — машина должна оставаться безопасной и проходить техосмотр.</p>
+    </section>
+
+    <section id="dream">
+        <h2>Автомобили мечты</h2>
+        <ul>
+            <li>🚗 <strong>Nissan Skyline GT-R (R32)</strong> — легенда, полный привод, рядная шестёрка с турбиной. Классика японского тюнинга.</li>
+            <li>🚙 <strong>Toyota Land Cruiser 80</strong> — для поездок на природу и рыбалку. Надёжность и рамная конструкция.</li>
+            <li>🏎️ <strong>BMW E30</strong> — задний привод, идеальный баланс, бесконечные возможности для кастомизации.</li>
+        </ul>
+        
+        <div class="quote">
+            "Тюнинг — это способ выразить себя. Моя машина — продолжение меня."
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Галерея — мои проекты и вдохновение</h2>
+        <div class="car-gallery">
+            <div class="car-card">
+                <img src="https://via.placeholder.com/250x150?text=ВАЗ+2107+мой+проект" alt="Мой ВАЗ 2107">
+                <h3>ВАЗ 2107</h3>
+                <p>Моя первая "ласточка". Сделана шумоизоляция, новая подвеска.</p>
+            </div>
+            <div class="car-card">
+                <img src="https://via.placeholder.com/250x150?text=Honda+Civic" alt="Honda Civic проект">
+                <h3>Honda Civic</h3>
+                <p>Текущий проект. Планирую доработку подвески и колёс.</p>
+            </div>
+            <div class="car-card">
+                <img src="https://via.placeholder.com/250x150?text=Nissan+Skyline+R32" alt="Nissan Skyline мечты">
+                <h3>Автомобиль мечты</h3>
+                <p>Nissan Skyline GT-R R32 — цель на будущее.</p>
+            </div>
+        </div>
+        <figure>
+            <img src="https://via.placeholder.com/800x250?text=Мой+процесс+доработки+автомобиля" alt="Процесс доработки">
+            <figcaption>Я за работой в гараже — замена тормозных колодок и диагностика подвески</figcaption>
+        </figure>
+    </section>
+
+    <section id="contact">
+        <h2>Связаться со мной</h2>
+        <p>Всегда рад пообщаться с единомышленниками! Если тоже увлекаешься авто, давай общаться:</p>
+        <ul>
+            <li>📧 Email: <a href="mailto:qlebqwerty3747@gmail.com">qlebqwerty3747@gmail.com</a></li>
+            <li>📸 Instagram: <a href="#">@daba_auto_project</a> (выкладываю процесс доработок)</li>
+            <li>💬 Telegram: <a href="#">@daba_car</a></li>
+            <li>🎓 ИРНИТУ, Таможенное дело — группа <strong>ТД-24-1</strong></li>
+        </ul>
+        <p>📍 Иркутск, Россия</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Андыков Даба, ИРНИТУ (Таможенное дело). Все права защищены.</p>
+    <p>Сайт сделан в рамках учебного задания. Реальные фото своих проектов добавлю позже :)</p>
+    <p>🏁 «Постройка авто — это искусство терпения и любви к деталям»</p>
+</footer>
+
+</body>
+</html>
